@@ -17,7 +17,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "pagefind": "^1.6.0"
   }
 }
